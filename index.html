@@ -60,7 +60,7 @@
   }
   .brand { display: flex; align-items: center; gap: 12px; }
   .brand-logo {
-    width: 72px; height: 72px; border-radius: 50%;
+    width: 72px; height: 72px;
     display: grid; place-items: center;
     position: relative;
     flex-shrink: 0;
@@ -69,8 +69,6 @@
     width: 100%; height: 100%; display: block;
     object-fit: contain;
     border-radius: 50%;
-    padding: 4px;
-    background: linear-gradient(135deg, #1a2d54, #0a1124);
   }
   .brand-logo::after {
     content: ''; position: absolute; inset: -8px;
@@ -284,7 +282,7 @@
     100% { transform: scale(1.08) rotate(3deg); }
   }
   .hero-bowl::after {
-    content: '🍢'; position: absolute;
+    content: '🛍️'; position: absolute;
     top: 50%; left: 50%; transform: translate(-50%, -50%);
     font-size: 130px; filter: drop-shadow(0 10px 30px rgba(0,0,0,0.6));
     z-index: 2;
@@ -871,7 +869,7 @@
     .availability-row .availability-hint { font-size: 9px; }
   }
 
-  /* ============ UNAVAILABLE DISH (في القائمة العامة) ============ */
+  /* ============ UNAVAILABLE PRODUCT (في القائمة العامة) ============ */
   .dish.is-unavailable {
     opacity: 0.65;
     filter: grayscale(0.45);
@@ -1104,23 +1102,15 @@
   }
   .hero-logo-show .logo-frame {
     position: relative; z-index: 2;
-    width: 78%; height: 78%; border-radius: 50%;
-    background:
-      radial-gradient(circle at 50% 40%, rgba(251,191,36,0.18), transparent 65%),
-      linear-gradient(135deg, #16264d, #0a1124);
-    border: 3px solid rgba(251,191,36,0.55);
-    box-shadow:
-      0 0 0 6px rgba(251,191,36,0.10),
-      0 20px 60px rgba(0,0,0,0.55),
-      inset 0 0 40px rgba(251,191,36,0.10);
-    overflow: hidden;
+    width: 90%; height: 90%;
     display: grid; place-items: center;
-    padding: 10px;
   }
   .hero-logo-show .logo-frame img {
     width: 100%; height: 100%;
     object-fit: contain;
     display: block;
+    border-radius: 50%;
+    filter: drop-shadow(0 20px 50px rgba(0,0,0,0.6)) drop-shadow(0 0 30px rgba(251,191,36,0.25));
   }
   .hero-logo-show .logo-frame .logo-fallback {
     width: 100%; height: 100%;
@@ -1152,7 +1142,7 @@
   @media (max-width: 600px) {
     .hero-logo-show { max-width: 230px; }
     .hero-logo-show .logo-badge { font-size: 10px; padding: 5px 14px; }
-    .hero-logo-show .logo-frame { padding: 8px; }
+    .hero-logo-show .logo-frame { width: 95%; height: 95%; }
   }
 
   /* ============ RESPONSIVE ============ */
@@ -1285,7 +1275,7 @@
   }
   .cart-badge.show { transform: scale(1); }
 
-  /* ============ QTY STEPPER ON DISH ============ */
+  /* ============ QTY STEPPER ON PRODUCT ============ */
   .qty-row {
     display: flex; align-items: center; justify-content: space-between;
     gap: 10px; margin-top: 14px;
@@ -1451,7 +1441,7 @@
   }
   .btn-checkout svg { width: 22px; height: 22px; }
 
-  /* ============ ADMIN: ADD NEW DISH ============ */
+  /* ============ ADMIN: ADD NEW PRODUCT ============ */
   .admin-add-row {
     display: flex; gap: 10px; margin-bottom: 14px;
   }
@@ -1575,7 +1565,7 @@
   <div class="topbar-inner">
     <div class="brand">
       <div class="brand-logo">
-        <img src="logo.png" alt="KHALED STORE" onerror="this.onerror=null;var fb=document.createElement('div');fb.className='logo-fallback';fb.textContent='KS';this.replaceWith(fb);" />
+        <img src="https://lh3.googleusercontent.com/d/1vzK1Ol9ci4euXLRncjpOMN961xOFRaQM" alt="KHALED STORE" onerror="this.onerror=null;if(!this.dataset.fb){this.dataset.fb='1';this.src='logo.png';}else{var fb=document.createElement('div');fb.className='logo-fallback';fb.textContent='KS';this.replaceWith(fb);}" />
       </div>
       <div class="brand-text">
         <h1>KHALED STORE</h1>
@@ -1626,7 +1616,7 @@
     <div class="hero-logo-show">
       <div class="logo-ring"></div>
       <div class="logo-frame">
-        <img src="logo.png" alt="KHALED STORE" onerror="this.onerror=null;var fb=document.createElement('div');fb.className='logo-fallback';fb.textContent='KHALED STORE';this.replaceWith(fb);" />
+        <img src="https://lh3.googleusercontent.com/d/1vzK1Ol9ci4euXLRncjpOMN961xOFRaQM" alt="KHALED STORE" onerror="this.onerror=null;if(!this.dataset.fb){this.dataset.fb='1';this.src='logo.png';}else{var fb=document.createElement('div');fb.className='logo-fallback';fb.textContent='KHALED STORE';this.replaceWith(fb);}" />
       </div>
       <div class="logo-badge">KHALED STORE</div>
     </div>
@@ -1752,7 +1742,7 @@
     <div class="footer-brand">
       <div class="brand">
         <div class="brand-logo">
-          <img src="logo.png" alt="KHALED STORE" onerror="this.onerror=null;var fb=document.createElement('div');fb.className='logo-fallback';fb.textContent='KS';this.replaceWith(fb);" />
+          <img src="https://lh3.googleusercontent.com/d/1vzK1Ol9ci4euXLRncjpOMN961xOFRaQM" alt="KHALED STORE" onerror="this.onerror=null;if(!this.dataset.fb){this.dataset.fb='1';this.src='logo.png';}else{var fb=document.createElement('div');fb.className='logo-fallback';fb.textContent='KS';this.replaceWith(fb);}" />
         </div>
         <div class="brand-text">
           <h1>KHALED STORE</h1>
@@ -1765,7 +1755,6 @@
       <h4>القائمة</h4>
       <a href="#menu">المنتجات</a>
       <a href="#menu">العروض</a>
-      <a href="#menu">بروشات روايال</a>
       <a href="#menu">التوصيل</a>
     </div>
     <div class="footer-col">
@@ -1827,7 +1816,7 @@
         <button class="admin-tab" data-tab="settings">الإعدادات</button>
       </div>
 
-      <!-- DISHES TAB -->
+      <!-- PRODUCTS TAB -->
       <div class="admin-panel-content active" id="tab-dishes">
         <div class="admin-add-row">
           <button class="btn-add-new" onclick="addNewDish()">➕ إضافة منتج جديد</button>
@@ -1865,7 +1854,7 @@
           <input type="text" id="setPhone" placeholder="213555340359" />
         </div>
         <div class="settings-field">
-          <label>سعر الباك العائلي (دج)</label>
+          <label>سعر العرض الخاص (دج)</label>
           <input type="text" id="setPackPrice" placeholder="1850" />
         </div>
         <div class="settings-field">
@@ -1949,7 +1938,7 @@ const DEFAULT_SETTINGS = {
    ============================================================
    ملاحظة: يوجد شيتان منفصلان:
      • شيت الطلبات (Orders):  https://sheetdb.io/api/v1/okz6ie3el4th5
-     • شيت الأطباق (Dishes):   https://sheetdb.io/api/v1/8b6azm5nyfxj9  ← الجديد
+     • شيت المنتجات (Products):   https://sheetdb.io/api/v1/8b6azm5nyfxj9  ← الجديد
 
    أعمدة شيت الطلبات (4 أعمدة):
      • product      → رقم الطلب (مفتاح فريد بصيغة MZ-XXXXXX)
@@ -1957,7 +1946,7 @@ const DEFAULT_SETTINGS = {
      • decription   → تفاصيل الطلب الكاملة — مسافة بعد الكلمة!
      • etat         → الحالة (en attente / confirmé / livré / annulé)
 
-   أعمدة شيت الأطباق (5 أعمدة):
+   أعمدة شيت المنتجات (5 أعمدة):
      • product         → اسم المنتتج (مفتاح فريد)
      • prix            → السعر بالدج
      • decription      → وصف المنتتج — مسافة بعد الكلمة!
@@ -1988,7 +1977,7 @@ const SHEETDB_COL_DESCRIPTION = 'decription ';   // ← مسافة بعد الك
 const SHEETDB_COL_ETAT        = 'etat';
 const ORDER_DEFAULT_STATUS = 'en attente';
 
-// ----- شيت الأطباق (Dishes) — جديد -----
+// ----- شيت المنتجات (Products) — جديد -----
 const DISHES_API   = 'https://sheetdb.io/api/v1/8b6azm5nyfxj9';
 const DISHES_SHEET = 'Feuille 1';
 const SHEETDB_COL_DISPONIBLE = 'dispo-nodispo';   // ← عمود التوفّر (dispo/nodispo) بشرطة
@@ -2000,7 +1989,7 @@ const SHEETDB_COL_DISPONIBLE = 'dispo-nodispo';   // ← عمود التوفّر
 //   dispo-nodispo → التوفّر (dispo = متوفر / nodispo = غير متوفر)
 
 /* ---- Helpers low-level للتعامل مع SheetDB (عام لأي شيت) ---- */
-// ملاحظة: limit مرتفعة جداً (100000) لدعم عدد لا متناهي من الأطباق والطلبات.
+// ملاحظة: limit مرتفعة جداً (100000) لدعم عدد لا متناهي من المنتجات والطلبات.
 async function sheetdbGetAll(apiUrl, sheet) {
   const url = `${apiUrl}?sheet=${encodeURIComponent(sheet)}&limit=100000`;
   const res = await fetch(url, { cache: 'no-store' });
@@ -2047,16 +2036,13 @@ async function sheetdbDeleteAll(apiUrl, sheet) {
   return await res.json();
 }
 
-/* ============ DISHES (الأطباق من شيت 8b6azm5nyfxj9) ============ */
+/* ============ PRODUCTS (المنتجات من شيت 8b6azm5nyfxj9) ============ */
 
 // جدول الاستعارة بالاسم: للأطباق المعروفة نوفّر شارة وإيموجي وصورة افتراضية
 // (للأطباق المخصّصة من الشيت بدون قيم افتراضية نستخدم قيم فارغة + إيموجي عام)
 const KNOWN_DISH_META = {
-  'طاكوس 3':       { emoji: '🌯', badge: 'عرض', badgeType: 'hot' },
-  'pack عائلي':    { emoji: '🍱', badge: 'الأكثر طلباً', badgeType: '' },
-  'كباب لحم':      { emoji: '🍢', badge: '', badgeType: '' },
-  'بروشات روايال': { emoji: '👑', badge: 'فاخر', badgeType: 'hot' },
-  'كباب سكالوب':   { emoji: '🍖', badge: 'مميز', badgeType: '' }
+  // متجر منتجات متنوعة — لا توجد عناصر مخصّصة مسبقاً
+  // كل منتج يأخذ إيموجي عام 🛍️ ما لم يُحدّد له غير ذلك
 };
 
 function slugify(name) {
@@ -2064,7 +2050,7 @@ function slugify(name) {
   return String(name || '').trim()
     .replace(/\s+/g, '-')
     .replace(/[^\p{L}\p{N}-]/gu, '')
-    .toLowerCase() || 'dish-' + Date.now();
+    .toLowerCase() || 'product-' + Date.now();
 }
 
 function rowToDish__raw(row)  {
@@ -2074,7 +2060,7 @@ function rowToDish__raw(row)  {
   const imgUrl  = (row[SHEETDB_COL_ETAT]        || '').toString().trim();
   const dispoRaw= (row[SHEETDB_COL_DISPONIBLE]  || 'dispo').toString().trim().toLowerCase();
 
-  const meta = KNOWN_DISH_META[name] || { emoji: '🍽️', badge: '', badgeType: '' };
+  const meta = KNOWN_DISH_META[name] || { emoji: '🛍️', badge: '', badgeType: '' };
 
   // التوفّر: «dispo» = متوفر (القيمة الافتراضية)، «nodispo» = غير متوفر
   // كذلك نقبل القيم التقليدية non/0/false كإحتياط
@@ -2119,7 +2105,7 @@ function dishToRow(dish) {
 }
 
 // حالة الذاكرة المؤقتة للأطباق (تُستخدم في لوحة الإدارة)
-let _dishesCache = null;        // آخر قائمة أطباق محمّلة من الشيت
+let _dishesCache = null;        // آخر قائمة منتجات محمّلة من الشيت
 let _dishEditorState = null;    // حالة المحرّر (مع متابعة التغييرات)
 
 /* ---- محلّل CSV بسيط يدعم الحقول المقتبسة وعلامات الاقتباس المزدوجة ---- */
@@ -2207,7 +2193,7 @@ function fetchGvizJSON(url, options = {}) {
   });
 }
 
-/* ---- قراءة الأطباق مباشرة من Google Sheets عبر gviz JSON (مجاني وغير محدود) ---- */
+/* ---- قراءة المنتجات مباشرة من Google Sheets عبر gviz JSON (مجاني وغير محدود) ---- */
 // دالة مساعدة: تعيد قيمة العمود من كائن الصفوف بشكل مرن يقبل أسماء الأعمدة
 // بمختلف الصيغ (مع/بدون مسافات، مع/بدون شرطة)
 function getColValue(obj, ...candidates) {
@@ -2281,7 +2267,7 @@ async function fetchDishesFromSheet() {
   // اقرأ التعديلات المحلية المحفوظة من لوحة الإدارة
   let localDishes = [];
   try {
-    localDishes = JSON.parse(localStorage.getItem('mashawi_dishes_cache') || 'null') || [];
+    localDishes = JSON.parse((localStorage.getItem('khaled_dishes_cache') || localStorage.getItem('mashawi_dishes_cache')) || 'null') || [];
   } catch {}
   // ادمج: المنتجات المحلية تأخذ الأولوية (بالاسم)، ثم منتجات الشيت غير المكرّرة
   const byName = {};
@@ -2297,7 +2283,7 @@ async function fetchDishesFromSheet() {
   const merged = Object.values(byName);
   const withImgs = applyLocalImageOverrides(merged);
   if (withImgs.length) {
-    try { localStorage.setItem('mashawi_dishes_cache', JSON.stringify(withImgs)); } catch {}
+    try { localStorage.setItem('khaled_dishes_cache', JSON.stringify(withImgs)); } catch {}
   }
   return withImgs;
 }
@@ -2358,7 +2344,7 @@ async function updateOrderStatusInSheet(orderNum, newStatus) {
 /* ============================================================ */
 
 /* ============ STORAGE ============ */
-/* loadDishes الآن async — يجلب من شيت الأطباق 8b6azm5nyfxj9 */
+/* loadDishes الآن async — يجلب من شيت المنتجات 8b6azm5nyfxj9 */
 async function loadDishes() {
   if (_dishesCache && _dishesCache.length) {
     return _dishesCache;
@@ -2371,7 +2357,7 @@ async function loadDishes() {
 function loadDishesSync() {
   if (_dishesCache && _dishesCache.length) return _dishesCache;
   try {
-    const cached = JSON.parse(localStorage.getItem('mashawi_dishes_cache') || 'null');
+    const cached = JSON.parse((localStorage.getItem('khaled_dishes_cache') || localStorage.getItem('mashawi_dishes_cache')) || 'null');
     if (cached && cached.length) return cached;
   } catch {}
   return JSON.parse(JSON.stringify(DEFAULT_DISHES));
@@ -2379,15 +2365,15 @@ function loadDishesSync() {
 
 function loadSettings() {
   try {
-    return Object.assign({}, DEFAULT_SETTINGS, JSON.parse(localStorage.getItem('mashawi_settings') || '{}'));
+    return Object.assign({}, DEFAULT_SETTINGS, JSON.parse((localStorage.getItem('khaled_settings') || localStorage.getItem('mashawi_settings')) || '{}'));
   } catch { return Object.assign({}, DEFAULT_SETTINGS); }
 }
 function saveDishesStorage(dishes) {
   // نحتفظ بالنسخة المحلية فقط كنسخة احتياطية — المصدر الحقيقي هو الشيت
   _dishesCache = dishes;
-  try { localStorage.setItem('mashawi_dishes_cache', JSON.stringify(dishes)); } catch {}
+  try { localStorage.setItem('khaled_dishes_cache', JSON.stringify(dishes)); } catch {}
 }
-function saveSettingsStorage(s) { localStorage.setItem('mashawi_settings', JSON.stringify(s)); }
+function saveSettingsStorage(s) { localStorage.setItem('khaled_settings', JSON.stringify(s)); }
 
 /* ============ RENDER MENU ============ */
 async function renderMenu() {
@@ -2395,8 +2381,8 @@ async function renderMenu() {
   if (!grid) return;
   // عرض شاشة تحميل مؤقتة أثناء الجلب
   grid.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:60px 20px;color:var(--text-mute);">
-    <div style="font-size:48px;margin-bottom:14px;">🍗</div>
-    <p>جاري تحميل القائمة…</p>
+    <div style="font-size:48px;margin-bottom:14px;">🛍️</div>
+    <p>جاري تحميل المنتجات…</p>
   </div>`;
   let dishes;
   try {
@@ -2418,8 +2404,8 @@ async function renderMenu() {
     const imgHtml = d.image
       ? `<img src="${d.image}" alt="${escapeHtml(d.name)}" />`
       : (d.defaultImage
-        ? `<img src="${d.defaultImage}" alt="${escapeHtml(d.name)}" onerror="this.onerror=null;this.parentNode.innerHTML='<div class=\\'placeholder\\'>${d.emoji || '🍽️'}</div>';" />`
-        : `<div class="placeholder">${d.emoji || '🍽️'}</div>`);
+        ? `<img src="${d.defaultImage}" alt="${escapeHtml(d.name)}" onerror="this.onerror=null;this.parentNode.innerHTML='<div class=\\'placeholder\\'>${d.emoji || '🛍️'}</div>';" />`
+        : `<div class="placeholder">${d.emoji || '🛍️'}</div>`);
     const badge = d.badge ? `<div class="dish-badge ${d.badgeType === 'hot' ? 'hot' : ''}">${escapeHtml(d.badge)}</div>` : '';
     const isAvailable = d.available !== false;
     const addCartBtn = isAvailable
@@ -2478,14 +2464,14 @@ function addToCartFromDish(i) {
     showToast('⚠ جاري تحميل المنتجات، حاول مرة أخرى');
     return;
   }
-  // منع إضافة طبق غير متوفر إلى السلة
+  // منع إضافة منتج غير متوفر إلى السلة
   if (d.available === false) {
     showToast('⚠ هذا المنتج غير متوفر حالياً');
     return;
   }
   const qtyEl = document.getElementById('qty-' + i);
   const qty = parseInt(qtyEl ? qtyEl.textContent : '1') || 1;
-  // نمرّر كائن الطبق كاملاً ليُحفظ في السلة (snapshot)
+  // نمرّر كائن المنتج كاملاً ليُحفظ في السلة (snapshot)
   addToCart(d, qty);
   showToast(`تمت إضافة ${qty}× ${d.name} إلى السلة ✓`);
   if (qtyEl) qtyEl.textContent = '1';
@@ -2513,7 +2499,7 @@ function handleLogoClick() {
 function openAdmin() {
   document.getElementById('adminModal').classList.add('active');
   // check if already logged in
-  if (sessionStorage.getItem('mashawi_admin') === '1') {
+  if ((sessionStorage.getItem('khaled_admin') || sessionStorage.getItem('mashawi_admin')) === '1') {
     showAdminPanel();
   } else {
     document.getElementById('loginPanel').style.display = 'block';
@@ -2535,9 +2521,9 @@ function tryLogin(e) {
   e.preventDefault();
   const pass = document.getElementById('adminPass').value;
   const settings = loadSettings();
-  // قبول كلمة المرور المحفوظة أو كلمة المرور الافتراضية 'admin' كباب خلفي دائم
+  // قبول كلمة المرور المحفوظة أو كلمة المرور الافتراضية 'admin' كوسيلة احتياطية دائمة
   if (pass === settings.password || pass === 'admin') {
-    sessionStorage.setItem('mashawi_admin', '1');
+    sessionStorage.setItem('khaled_admin', '1');
     showAdminPanel();
     showToast('مرحباً بك في لوحة التحكم 🔓');
   } else {
@@ -2549,7 +2535,7 @@ function tryLogin(e) {
 function showAdminPanel() {
   document.getElementById('loginPanel').style.display = 'none';
   document.getElementById('adminPanel').style.display = 'block';
-  // جلب الأطباق من الشيت ثم عرضها في المحرّر
+  // جلب المنتجات من الشيت ثم عرضها في المحرّر
   refreshEditorFromSheet().catch(e => {
     console.warn('refreshEditorFromSheet failed on showAdminPanel:', e);
     renderDishEditor();   // fallback لعرض الكاش المحلي
@@ -2572,8 +2558,8 @@ document.querySelectorAll('.admin-tab').forEach(tab => {
   });
 });
 
-/* ============ DISH EDITOR ============ */
-/* المحرّر يعمل على نسخة محلية (in-memory) من الأطباق. كل تعديل (إضافة/حذف/تعديل)
+/* ============ PRODUCT EDITOR ============ */
+/* المحرّر يعمل على نسخة محلية (in-memory) من المنتجات. كل تعديل (إضافة/حذف/تعديل)
    يبقى في الذاكرة حتى يضغط المستخدم "حفظ التغييرات" — حينها نزامن مع الشيت.
 */
 function getEditorDishes() {
@@ -2599,7 +2585,7 @@ function getVisibleEditorDishes() {
 }
 
 async function refreshEditorFromSheet() {
-  // إعادة جلب الأطباق من الشيت وإعادة بناء الحالة
+  // إعادة جلب المنتجات من الشيت وإعادة بناء الحالة
   _dishesCache = null;
   const fresh = await fetchDishesFromSheet();
   saveDishesStorage(fresh);
@@ -2633,8 +2619,8 @@ function renderDishEditor() {
 
   list.innerHTML = dishes.map((d, i) => {
     const thumb = (d.__pendingImage || d.image || d.defaultImage)
-      ? `<img src="${escapeHtml(d.__pendingImage || d.image || d.defaultImage)}" alt="" onerror="this.onerror=null;this.replaceWith(Object.assign(document.createElement('div'),{textContent:'${d.emoji || '🍽️'}',className:'dish-edit-thumb-emoji'}));" />`
-      : (d.emoji || '🍽️');
+      ? `<img src="${escapeHtml(d.__pendingImage || d.image || d.defaultImage)}" alt="" onerror="this.onerror=null;this.replaceWith(Object.assign(document.createElement('div'),{textContent:'${d.emoji || '🛍️'}',className:'dish-edit-thumb-emoji'}));" />`
+      : (d.emoji || '🛍️');
     const isNew = d.__isNew;
     const isAvailable = d.available !== false;
     return `
@@ -2691,13 +2677,13 @@ function updateAvailabilityLabel(i, checked) {
 function addNewDish() {
   const dishes = getEditorDishes();
   const newDish = {
-    id:           'dish-' + Date.now(),
+    id:           'product-' + Date.now(),
     name:         'منتج جديد',
     desc:         'وصف المنتتج الجديد',
     price:        300,
     badge:        '',
     badgeType:    '',
-    emoji:        '🍽️',
+    emoji:        '🛍️',
     defaultImage: '',
     image:        '',
     available:    true,
@@ -2773,7 +2759,7 @@ function removeLocalImage(name) {
   try { localStorage.removeItem(imgStorageKey(name)); } catch {}
 }
 
-/* مزامنة قيم الحقول من البطاقات إلى كائنات الأطباق — تحافظ على ما كتبه المستخدم
+/* مزامنة قيم الحقول من البطاقات إلى كائنات المنتجات — تحافظ على ما كتبه المستخدم
    قبل أي إعادة بناء للمحرّر (مثلاً بعد رفع صورة) */
 function syncCardsToDishes() {
   const cards = document.querySelectorAll('.dish-edit-card');
@@ -2924,7 +2910,7 @@ async function saveDishes() {
     badge: d.badge || '', emoji: d.emoji || '🛍️',
     available: d.available !== false
   }));
-  try { localStorage.setItem('mashawi_dishes_cache', JSON.stringify(localSnapshot)); } catch (e) { console.warn('local cache save failed', e); }
+  try { localStorage.setItem('khaled_dishes_cache', JSON.stringify(localSnapshot)); } catch (e) { console.warn('local cache save failed', e); }
   _dishesCache = null; // إعادة القراءة في المرة القادمة
 
   // 3) مؤشر تحميل
@@ -2944,7 +2930,7 @@ async function saveDishes() {
     } else if (d.__isNew) {
       operations.push({ type: 'post', dish: d });
     } else if (d.__originalName) {
-      // تحقّق إن كان الطبق قد تغيّر فعلاً (شاملاً التوفّر)
+      // تحقّق إن كان المنتج قد تغيّر فعلاً (شاملاً التوفّر)
       const changed =
         d.name        !== d.__originalName ||
         d.desc        !== (d.__loadedDesc || '') ||
@@ -3050,7 +3036,7 @@ async function saveDishes() {
 }
 
 function resetDishes() {
-  if (!confirm('هل تريد استرجاع الأطباق الافتراضية؟ سيتم فقدان كل التعديلات غير المحفوظة.')) return;
+  if (!confirm('هل تريد استرجاع المنتجات الافتراضية؟ سيتم فقدان كل التعديلات غير المحفوظة.')) return;
   // نلغي التغييرات المحلية ونعيد الجلب من الشيت
   _dishEditorState = null;
   refreshEditorFromSheet().then(() => {
@@ -3087,7 +3073,7 @@ function saveSettings() {
 
 function resetSettings() {
   if (!confirm('استرجاع الإعدادات الافتراضية؟')) return;
-  localStorage.removeItem('mashawi_settings');
+  localStorage.removeItem('khaled_settings'); try{localStorage.removeItem('mashawi_settings')}catch(e){};
   renderSettingsEditor();
   applySettings();
   showToast('تم الاسترجاع ✓');
@@ -3128,12 +3114,12 @@ const COMMISSION_RESET_CODE = 'lamona26';
 
 function loadCommission() {
   try {
-    return JSON.parse(localStorage.getItem('mashawi_commission') || '{"total":0,"orders":0}');
+    return JSON.parse((localStorage.getItem('khaled_commission') || localStorage.getItem('mashawi_commission')) || '{"total":0,"orders":0}');
   } catch { return { total: 0, orders: 0 }; }
 }
 
 function saveCommission(c) {
-  localStorage.setItem('mashawi_commission', JSON.stringify(c));
+  localStorage.setItem('khaled_commission', JSON.stringify(c));
 }
 
 function addCommission() {
@@ -3194,12 +3180,12 @@ document.querySelectorAll('#nav a').forEach(a => {
 
 /* ============ CART SYSTEM ============ */
 /* هيكل السلة الجديد: cart[id] = { qty, name, price, image, emoji, available }
-   نحتفظ بنسخة كاملة من بيانات الطبق وقت الإضافة (snapshot) حتى تظهر العناصر
-   دائماً في السلة حتى لو تغيّرت قائمة الأطباق أو فشل تحميلها من Google Sheets. */
+   نحتفظ بنسخة كاملة من بيانات المنتج وقت الإضافة (snapshot) حتى تظهر العناصر
+   دائماً في السلة حتى لو تغيّرت قائمة المنتجات أو فشل تحميلها من Google Sheets. */
 function loadCart() {
   let cart;
   try {
-    cart = JSON.parse(localStorage.getItem('mashawi_cart') || '{}');
+    cart = JSON.parse((localStorage.getItem('khaled_cart') || localStorage.getItem('mashawi_cart')) || '{}');
   } catch { cart = {}; }
   // ترحيل السلة القديمة (cart[id] = رقم) إلى الصيغة الجديدة (cart[id] = {qty, ...})
   let migrated = false;
@@ -3222,28 +3208,28 @@ function migrateLegacyEntry(id, qty) {
       name: d.name,
       price: parseInt(d.price) || 0,
       image: d.image || d.defaultImage || '',
-      emoji: d.emoji || '🍽️',
+      emoji: d.emoji || '🛍️',
       available: d.available !== false
     };
   }
   if (id === 'pack-virtual') {
     return {
       qty,
-      name: 'الباك العائلي',
+      name: 'عرض خاص',
       price: parseInt(settings.packPrice) || 1850,
       image: '',
-      emoji: '🍱',
+      emoji: '🎁',
       available: true
     };
   }
-  // طبق لم يعد موجوداً — نحتفظ به باسم افتراضي حتى لا يضيع من السلة
-  return { qty, name: 'منتج', price: 0, image: '', emoji: '🍽️', available: true };
+  // منتج لم يعد موجوداً — نحتفظ به باسم افتراضي حتى لا يضيع من السلة
+  return { qty, name: 'منتج', price: 0, image: '', emoji: '🛍️', available: true };
 }
 function saveCart(cart) {
-  localStorage.setItem('mashawi_cart', JSON.stringify(cart));
+  localStorage.setItem('khaled_cart', JSON.stringify(cart));
 }
 
-/* addToCart تقبل كائن الطبق كاملاً (موصى به) أو مجرد id (للتوافق القديم) */
+/* addToCart تقبل كائن المنتج كاملاً (موصى به) أو مجرد id (للتوافق القديم) */
 function addToCart(dish, qty) {
   qty = Math.max(1, parseInt(qty) || 1);
   const cart = loadCart();
@@ -3260,7 +3246,7 @@ function addToCart(dish, qty) {
       name: dish.name || 'منتج',
       price: parseInt(dish.price) || 0,
       image: dish.image || dish.defaultImage || '',
-      emoji: dish.emoji || '🍽️',
+      emoji: dish.emoji || '🛍️',
       available: dish.available !== false
     };
   } else {
@@ -3276,7 +3262,7 @@ function addPackToCart() {
   let packDish = dishes.find(d => d.id === 'pack');
   if (packDish) {
     if (packDish.available === false) {
-      showToast('⚠ الباك العائلي غير متوفر حالياً');
+      showToast('⚠ العرض الخاص غير متوفر حالياً');
       return;
     }
   }
@@ -3284,10 +3270,10 @@ function addPackToCart() {
     const settings = loadSettings();
     packDish = {
       id: 'pack-virtual',
-      name: 'الباك العائلي',
+      name: 'عرض خاص',
       price: parseInt(settings.packPrice) || 1850,
       available: true,
-      emoji: '🍱'
+      emoji: '🎁'
     };
   }
   addToCart(packDish, 1);
@@ -3385,27 +3371,27 @@ function renderCart() {
       name = entry.name;
       unitPrice = parseInt(entry.price) || 0;
       const thumbSrc = entry.image || '';
-      const emoji = entry.emoji || '🍽️';
+      const emoji = entry.emoji || '🛍️';
       thumbHtml = thumbSrc
         ? `<img src="${escapeHtml(thumbSrc)}" alt="" onerror="this.onerror=null;this.replaceWith(Object.assign(document.createElement('span'),{textContent:'${emoji}'}));" />`
         : emoji;
     } else {
-      // سلة قديمة (رقم فقط) — جلب من قائمة الأطباق
+      // سلة قديمة (رقم فقط) — جلب من قائمة المنتجات
       const d = dishes.find(x => x.id === id);
       if (d) {
         name = d.name;
         unitPrice = d.price;
         const thumbSrc = d.image || d.defaultImage;
-        thumbHtml = thumbSrc ? `<img src="${escapeHtml(thumbSrc)}" alt="" />` : (d.emoji || '🍽️');
+        thumbHtml = thumbSrc ? `<img src="${escapeHtml(thumbSrc)}" alt="" />` : (d.emoji || '🛍️');
       } else if (id === 'pack-virtual') {
         unitPrice = parseInt(settings.packPrice) || 1850;
-        name = 'الباك العائلي';
-        thumbHtml = '🍱';
+        name = 'عرض خاص';
+        thumbHtml = '🎁';
       } else {
         // طبق محذوف — نعرضه بدل أن نخفيه (حتى لا يضيع من السلة)
         name = 'منتج';
         unitPrice = 0;
-        thumbHtml = '🍽️';
+        thumbHtml = '🛍️';
       }
     }
     const lineTotal = unitPrice * qty;
@@ -3509,7 +3495,7 @@ function submitOrder() {
 
     if (typeof entry === 'object' && entry.name) {
       // استخدم snapshot من السلة
-      // تحقّق من التوفّر الحالي في قائمة الأطباق إن وُجد
+      // تحقّق من التوفّر الحالي في قائمة المنتجات إن وُجد
       const liveDish = dishes.find(x => x.id === id);
       if (liveDish && liveDish.available === false) {
         skippedUnavailable++;
@@ -3524,7 +3510,7 @@ function submitOrder() {
         if (d.available === false) { skippedUnavailable++; continue; }
         unitPrice = d.price; name = d.name;
       } else if (id === 'pack-virtual') {
-        unitPrice = parseInt(settings.packPrice) || 1850; name = 'الباك العائلي';
+        unitPrice = parseInt(settings.packPrice) || 1850; name = 'عرض خاص';
       } else continue;
     }
     const lineTotal = unitPrice * qty;
@@ -3783,10 +3769,10 @@ async function checkSheetConnection() {
 
 /* ============ INIT ============ */
 function init() {
-  // تنظيف ذاكرة localStorage القديمة (مفتاح mashawi_dishes القديم لم يعد يُستخدم)
+  // تنظيف ذاكرة localStorage القديمة
   try { localStorage.removeItem('mashawi_dishes'); } catch {}
 
-  // عرض القائمة من شيت الأطباق (async)
+  // عرض القائمة من شيت المنتجات (async)
   renderMenu();
 
   applySettings();
@@ -3811,10 +3797,10 @@ function init() {
   // تحديث المؤشر كل 30 ثانية
   setInterval(checkSheetConnection, 30000);
 
-  // كل 15 ثانية، نتحقق إن كانت الأطباق قد تغيّرت في الشيت من الخارج
+  // كل 15 ثانية، نتحقق إن كانت المنتجات قد تغيّرت في الشيت من الخارج
   // (مثلاً: عدّل صاحب المحل الشيت يدوياً) — نعيد تحميل القائمة دون لمس المحرّر
   setInterval(async () => {
-    // لا نعيد التحميل إذا كانت لوحة الإدارة مفتوحة على تبويب الأطباق (حتى لا نُضيّع التعديلات)
+    // لا نعيد التحميل إذا كانت لوحة الإدارة مفتوحة على تبويب المنتجات (حتى لا نُضيّع التعديلات)
     const adminOpen = document.getElementById('adminModal')?.classList.contains('active');
     const dishesTabActive = document.querySelector('.admin-tab[data-tab="dishes"]')?.classList.contains('active');
     if (adminOpen && dishesTabActive) return;
